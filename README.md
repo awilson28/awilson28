@@ -7,8 +7,7 @@ I have over a decade of experience designing and building software, from early-s
 ## Experience
 
 - **The New York Times**: Spent seven years at the Times, including as a Staff Engineer responsible for Wirecutter's cloud infrastructure, platform architecture, and major system migrations.
-- **CHANI**: Senior Engineer working at the intersection of astrology and software, including the development of astrological product logic and synastry.
-- **VisibleHand & MyFin**: Founding engineer, building products and technical foundations from the ground up.
+- **VisibleHand**: Founding engineer, building products and technical foundations from the ground up.
 
 ## Technical expertise
 
