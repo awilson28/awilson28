@@ -1,6 +1,6 @@
 <h1 align="center">Ayana Wilson</h1>
 
-<h3 align="center">Software Engineer · Systems Architect · Astrologer</h3>
+<h3 align="center">Software Engineer · Systems Architect · DevOps Engineer · Astrologer</h3>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Former_Staff_Engineer-New_York_Times-25252B?style=for-the-badge" alt="Former Staff Engineer at The New York Times" />
